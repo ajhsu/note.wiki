@@ -5,3 +5,6 @@
 ## Best Practices
 
 ## Coding Style
+
+## Functional Programming
+* [Anjana Vakil: Immutable data structures for functional JS | JSConf EU 2017](https://www.youtube.com/watch?v=Wo0qiGPSV-s)
