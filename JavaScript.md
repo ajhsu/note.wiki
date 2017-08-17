@@ -15,3 +15,4 @@
 ## Type System
 * Flow Type
   * Types: https://flow.org/en/docs/types/
+  * 型別一律都是小寫，如：`x: number, y: string, z: boolean`，因為大寫是原生 JavaScript 類別的建構子。[來源](https://flow.org/en/docs/types/primitives/)
