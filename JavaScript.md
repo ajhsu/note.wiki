@@ -14,4 +14,4 @@
 
 ## Type System
 * Flow Type
- * Types: https://flow.org/en/docs/types/
+  * Types: https://flow.org/en/docs/types/
