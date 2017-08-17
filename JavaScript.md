@@ -20,6 +20,12 @@
 ## Performance
 
 ### Back-End Performance
+* Asset Compression
+  * PNG Compression
+    * TinyPNG
+  * Text-file compression
+    * UglifyJS
+* Gzip Compression
 
 ### Front-End Performance
 * Progressive Enhancement
