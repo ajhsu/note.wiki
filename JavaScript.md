@@ -16,3 +16,7 @@
 * [Flow: A Static Type Checker for JavaScript](https://flow.org/en/)
   * 型別一律都是小寫，如：`x: number, y: string, z: boolean`，因為大寫是原生 JavaScript 類別的建構子。[來源](https://flow.org/en/docs/types/primitives/)
   * 試玩後的反思：像這樣的強型別系統加上去，其實也需要一些時間成本，效益不一定會大於投入時間；而對於原本 Unit Test 已經完善的 JavaScript 專案來說，強型別不一定是 Must Have，而是一個 Nice To Have 的工具。總覺得，真的遇到常常被型別或者資料結構衝康的時候，再來考慮導入。
+
+## Checklist
+* [Front-End Performance Checklist 2017](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
+* [Progressive Web App Checklist - Google](https://developers.google.com/web/progressive-web-apps/checklist)
