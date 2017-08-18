@@ -47,6 +47,9 @@
   * Resource pre-fetch: `<link rel="preload" href="..." as="script">`, `<link rel="prefetch" href="...">`
 * Website structure
   * Minimal app shell: 最小化那個最主要的 shell bundle，然後透過 lazy load 來載入其他 fragment bundle。
+* Benchmark
+  * Chrome DevTools Profile
+  * [react-addons-perf](https://facebook.github.io/react/docs/perf.html): 用來測量 React Component 渲染時間及元件數量。
 
 #### Virtual
 * [Perceived Performance](https://en.wikipedia.org/wiki/Perceived_performance): It appears faster to the user as well as providing a visual cue to let them know the system is handling their request. (只是讓使用者覺得載入很快的技巧。)
