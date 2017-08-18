@@ -5,8 +5,12 @@
 ## Front-End Frameworks
 
 ## Best Practices
+* [JS the right way](http://jstherightway.org/)
 
 ## Coding Style
+
+### ESLint
+* [淺入淺出 eslint 與實作](https://denny.qollie.com/2016/07/11/eslint-fxcking-setup/)
 
 ## Functional Programming
 * [Anjana Vakil: Immutable data structures for functional JS | JSConf EU 2017](https://www.youtube.com/watch?v=Wo0qiGPSV-s)
