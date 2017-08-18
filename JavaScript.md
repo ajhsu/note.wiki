@@ -31,12 +31,22 @@
 * Gzip Compression
 
 ### Front-End Performance
-* Progressive Enhancement
-* Progressive Booting
-* Tree-shaking
+#### Actual
+* Tree-shaking: 拔掉那些沒有執行到的程式碼。
   * [How to do proper tree-shaking in Webpack 2](https://blog.craftlab.hu/how-to-do-proper-tree-shaking-in-webpack-2-e27852af8b21)
+* [CommonsChunkPlugin](https://webpack.js.org/plugins/commons-chunk-plugin/): By separating common modules from bundles, the resulting chunked file can be loaded once initially, and stored in cache for later use. 把 Bundle 裡面有共用到的模組獨立拔出來，這樣除了可以避免重複，也可以針對它做快取。
 * Code-splitting
 * Service Workers
+* 只渲染會看到的部分 (Detecting visibility of elements)
+  * Element.getBoundingClientRect
+  * [Intersection Observer API (Experimental)](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
+
+#### Virtual
+* [Perceived Performance](https://en.wikipedia.org/wiki/Perceived_performance): It appears faster to the user as well as providing a visual cue to let them know the system is handling their request. (只是讓使用者覺得載入很快的技巧。)
+  * Skeleton Screen
+  * Intrinsic placeholder
+* Progressive Enhancement
+* Progressive Booting
 
 ### Testing
 
