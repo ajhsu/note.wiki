@@ -54,6 +54,8 @@
 #### Virtual
 * [Perceived Performance](https://en.wikipedia.org/wiki/Perceived_performance): It appears faster to the user as well as providing a visual cue to let them know the system is handling their request. (只是讓使用者覺得載入很快的技巧。)
   * Skeleton Screen
+    * [How to Speed Up Your UX with Skeleton Screens](https://www.sitepoint.com/how-to-speed-up-your-ux-with-skeleton-screens/)
+    * [这个控件叫：Skeleton Screen/加载占位图](http://www.ftium4.com/skeleton-screen.html)
   * Intrinsic placeholder
 * Progressive Enhancement
 * Progressive Booting
