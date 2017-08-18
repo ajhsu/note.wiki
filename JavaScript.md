@@ -1,5 +1,6 @@
 ## Fundamentals
-
+* [http://javascript.info/](JavaScript.info: The Modern JavaScript Tutorial)
+  * 這邊是我打算翻譯他的 Repo，然後還有一些已經翻譯的放在 Gist。
 ## Front-End Frameworks
 
 ## Best Practices
@@ -35,6 +36,14 @@
   * [How to do proper tree-shaking in Webpack 2](https://blog.craftlab.hu/how-to-do-proper-tree-shaking-in-webpack-2-e27852af8b21)
 * Code-splitting
 * Service Workers
+
+### Testing
+
+#### Headless Chrome
+* [chrome-remote-interface](https://github.com/cyrus-and/chrome-remote-interface): Low-level protocol API that can control headless Chrome.
+* [puppeteer](https://github.com/GoogleChrome/puppeteer): High-level use-case driven API that also can control headless Chrome.
+* [What purpose does puppeteer serve over chrome-remote-interface? #289](https://github.com/GoogleChrome/puppeteer/issues/66)
+
 
 ## Checklist
 * [Front-End Performance Checklist 2017](https://www.smashingmagazine.com/2016/12/front-end-performance-checklist-2017-pdf-pages/)
