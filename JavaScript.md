@@ -31,6 +31,7 @@
 * Progressive Enhancement
 * Progressive Booting
 * Tree-shaking
+  * [How to do proper tree-shaking in Webpack 2](https://blog.craftlab.hu/how-to-do-proper-tree-shaking-in-webpack-2-e27852af8b21)
 * Code-splitting
 * Service Workers
 
