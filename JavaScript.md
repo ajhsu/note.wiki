@@ -5,7 +5,7 @@
 ## Front-End Frameworks
 
 ## Best Practices
-* [JS the right way](http://jstherightway.org/): 包含 JavaScript Code Style, The Good Parts, Must See, Patterns
+* [JS the right way](http://jstherightway.org/): 包含 Code Style, The Good Parts, Must See, Patterns
 
 ## Coding Style
 
