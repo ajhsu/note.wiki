@@ -43,6 +43,7 @@
 #### Headless Chrome
 * [chrome-remote-interface](https://github.com/cyrus-and/chrome-remote-interface): Low-level protocol API that can control headless Chrome.
 * [puppeteer](https://github.com/GoogleChrome/puppeteer): High-level use-case driven API that also can control headless Chrome.
+  * 試玩了一下還蠻不錯的，API 很簡單使用，chrome-remote-interface 有的基本功能也都有（包含頁面操控、截圖、整頁截圖、網路流量監聽等）
 * [What purpose does puppeteer serve over chrome-remote-interface? #289](https://github.com/GoogleChrome/puppeteer/issues/66)
 
 
