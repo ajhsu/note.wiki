@@ -1,6 +1,7 @@
 ## Fundamentals
-* [http://javascript.info/](JavaScript.info: The Modern JavaScript Tutorial)
-  * 這邊是我打算翻譯他的 Repo，然後還有一些已經翻譯的放在 Gist。
+* [JavaScript.info: The Modern JavaScript Tutorial](http://javascript.info/)
+  * 這邊我打算翻譯他的 Repo，然後還有一些已經翻譯的放在 [Gist](https://gist.github.com/ajhsu/e04596492e3b94e2801498376aed0370)。
+
 ## Front-End Frameworks
 
 ## Best Practices
