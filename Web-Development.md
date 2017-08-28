@@ -1,7 +1,10 @@
 ### Performance
 
 #### DNS Prefetching with `<link rel="dns-prefetch" href="//host_name_to_prefetch.com">`
-https://www.chromium.org/developers/design-documents/dns-prefetching
+* https://www.chromium.org/developers/design-documents/dns-prefetching
+* [DNS Prefetching - 預先做DNS解析，幫助網頁載入速度更快](https://cythilya.blogspot.tw/2016/06/dns-prefetching.html)
+* [DNS Prefetching的两三事](http://www.jianshu.com/p/c3a14a853c79)
+* [X-DNS-Prefetch-Control](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-DNS-Prefetch-Control)
 
 #### Content Preloading with `<link rel="preload">`
 https://developer.mozilla.org/en-US/docs/Web/HTML/Preloading_content
