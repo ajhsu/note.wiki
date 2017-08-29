@@ -1,5 +1,11 @@
 ### Performance
 
+### Chrome DevTools
+
+* [Get Started With Analyzing Runtime Performance](https://developers.google.com/web/tools/chrome-devtools/evaluate-performance/)
+* [
+Performance Analysis Reference](https://developers.google.com/web/tools/chrome-devtools/evaluate-performance/reference)
+
 #### script tag
 * `<script>`
 * `<script defer>`
