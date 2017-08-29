@@ -1,3 +1,10 @@
+## Performance
+* [Production best practices: performance and reliability - ExpressJS](https://expressjs.com/en/advanced/best-practice-performance.html)
+
+## Security
+* [Production Best Practices: Security - ExpressJS](https://expressjs.com/en/advanced/best-practice-security.html)
+* [Node.js Security Checklist - RisingStack](https://blog.risingstack.com/node-js-security-checklist/)
+
 ## Further readings
 * [Vue.js SSR 官方教學](https://vuejs.org/v2/guide/ssr.html): 含金量很高的 Server-side Rendering 教學，涵蓋了不少後端基礎。
   * [Source Code Structure](https://ssr.vuejs.org/en/structure.html): Best Practice for SSR code structure
