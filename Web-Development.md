@@ -1,5 +1,28 @@
 ### Performance
 
+#### script tag
+* <script>
+* <script defer>
+* <script async>
+* <script type="module">
+* <script type="module" async>
+* [時序圖](https://html.spec.whatwg.org/images/asyncdefer.svg)
+* [MDN - script](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script)
+
+所有 script tag 的 attribute
+
+```
+src — Address of the resource
+type — Type of embedded resource
+nomodule — Prevents execution in user agents that support module scripts
+charset — Character encoding of the external script resource
+async — Execute script when available, without blocking
+defer — Defer script execution
+crossorigin — How the element handles crossorigin requests
+nonce — Cryptographic nonce used in Content Security Policy checks [CSP]
+integrity — Integrity metadata used in Subresource Integrity checks [SRI]
+```
+
 #### DNS Prefetching
 
 `<link rel="dns-prefetch" href="//host_name_to_prefetch.com">`
