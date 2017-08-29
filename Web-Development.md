@@ -2,8 +2,8 @@
 
 #### script tag
 * `<script>`
-* `<script defer>`
-* `<script async>`
+* `<script defer>` - Set to indicate to a browser that the script is meant to be executed after the document has been parsed, but before firing **DOMContentLoaded**.
+* `<script async>` - Indicating that the browser should, if possible, execute the script asynchronously.
 * `<script type="module">`
 * `<script type="module" async>`
 * [時序圖](https://html.spec.whatwg.org/images/asyncdefer.svg)
