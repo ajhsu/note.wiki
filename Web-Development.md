@@ -1,12 +1,12 @@
 ### Performance
 
-### Chrome DevTools
+#### Profiling with Chrome DevTools
 
 * [Get Started With Analyzing Runtime Performance](https://developers.google.com/web/tools/chrome-devtools/evaluate-performance/)
 * [
 Performance Analysis Reference](https://developers.google.com/web/tools/chrome-devtools/evaluate-performance/reference)
 
-#### script tag
+#### `<script>` tag
 * `<script>`
 * `<script defer>`
   * Set to indicate to a browser that the script is meant to be executed after the document has been parsed, but before firing **DOMContentLoaded**.
@@ -55,6 +55,12 @@ https://developer.mozilla.org/en-US/docs/Web/HTML/Preloading_content
 `<link rel="prefetch" href="/images/big.jpeg">`
 
 https://developer.mozilla.org/en-US/docs/Web/HTTP/Link_prefetching_FAQ
+
+#### Stream Rendering
+* [Vue.js SSR - Streaming](https://ssr.vuejs.org/en/streaming.html)
+* [aickin/react-dom-stream](https://github.com/aickin/react-dom-stream): 使用 Stream 取代 `ReactDOM.renderToString()`
+* [Stream Your Way to Immediate Responses - Google](https://developers.google.com/web/updates/2016/06/sw-readablestreams): 涵蓋了一些 Stream 的基礎介紹。
+* [Faster React SSR With Rapscallion](https://formidable.com/blog/2017/introducing-rapscallion/): 這邊有一些 react stream rendering 的介紹。
 
 #### Further readings
 
