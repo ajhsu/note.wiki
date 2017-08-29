@@ -2,8 +2,12 @@
 
 #### script tag
 * `<script>`
-* `<script defer>` - Set to indicate to a browser that the script is meant to be executed after the document has been parsed, but before firing **DOMContentLoaded**.
-* `<script async>` - Indicating that the browser should, if possible, execute the script asynchronously.
+* `<script defer>`
+  * Set to indicate to a browser that the script is meant to be executed after the document has been parsed, but before firing **DOMContentLoaded**.
+  * Run in `<script>` tag's order. Suit for document's scripts.
+* `<script async>`
+  * Indicating that the browser should, if possible, execute the script asynchronously.
+  * Execute independently. Load first run first. Suit for independent script.
 * `<script type="module">`
 * `<script type="module" async>`
 * [時序圖](https://html.spec.whatwg.org/images/asyncdefer.svg)
@@ -22,6 +26,8 @@ crossorigin — How the element handles crossorigin requests
 nonce — Cryptographic nonce used in Content Security Policy checks [CSP]
 integrity — Integrity metadata used in Subresource Integrity checks [SRI]
 ```
+
+* [Page lifecycle: DOMContentLoaded, load, beforeunload, unload - JavaScript.info](https://javascript.info/onload-ondomcontentloaded)
 
 #### DNS Prefetching
 
