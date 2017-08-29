@@ -10,3 +10,6 @@
 
 * [The Benefits of Microcaching with NGINX](https://www.nginx.com/blog/benefits-of-microcaching-nginx/)
 * [https://blog.stackpath.com/glossary/micro-caching/](https://blog.stackpath.com/glossary/micro-caching/)
+
+#### 課外讀物
+* [Cache Replacement Policies - 當 Cache 存滿時的替換方法](https://en.wikipedia.org/wiki/Cache_replacement_policies)
