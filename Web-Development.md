@@ -1,11 +1,11 @@
 ### Performance
 
 #### script tag
-* <script>
-* <script defer>
-* <script async>
-* <script type="module">
-* <script type="module" async>
+* `<script>`
+* `<script defer>`
+* `<script async>`
+* `<script type="module">`
+* `<script type="module" async>`
 * [時序圖](https://html.spec.whatwg.org/images/asyncdefer.svg)
 * [MDN - script](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script)
 
