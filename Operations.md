@@ -13,3 +13,5 @@
 
 #### 課外讀物
 * [Cache Replacement Policies - 當 Cache 存滿時的替換方法](https://en.wikipedia.org/wiki/Cache_replacement_policies)
+  * LRU (Least Recently Used): 最近最少用的，先被踢掉
+    * [node-lru-cache](https://github.com/isaacs/node-lru-cache)
