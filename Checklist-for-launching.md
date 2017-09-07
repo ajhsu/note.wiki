@@ -203,7 +203,7 @@ Here are some guides in more practical way:
 * Keyboard accessibility is available
 * Correct input types are used
 
-### Aviability
+### Availability
 * `robots.txt` for health check
 * Is the url being monitored by our uptime-monitor?
 * Is the server being monitored by our server-monitor?
