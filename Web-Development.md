@@ -78,6 +78,7 @@ https://developer.mozilla.org/en-US/docs/Web/HTTP/Link_prefetching_FAQ
 #### Further readings
 
 * [Pre-* tricks](https://css-tricks.com/prefetching-preloading-prebrowsing/)
+* [Best Practices for Speeding Up Your Web Site - YDN](https://developer.yahoo.com/performance/rules.html)
 
 ### User Xperience
 * [如何修正壞 UI](https://medium.com/@zonble/%E7%BF%BB%E8%AD%AF-%E5%A6%82%E4%BD%95%E4%BF%AE%E6%AD%A3%E5%A3%9E-ui-2f972da15d5b)
