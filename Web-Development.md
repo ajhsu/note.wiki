@@ -1,3 +1,6 @@
+### Fundamental
+* [HTTP - MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP)
+
 ### Security
 * [OWASP - Clickjacking](https://www.owasp.org/index.php/Clickjacking)
 * [OWASP - Cross-Frame Scripting (XFS)](https://www.owasp.org/index.php/Cross_Frame_Scripting)
